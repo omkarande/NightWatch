@@ -1,0 +1,8 @@
+{"ts":"2026-11-25T02:10:00Z","level":"info","service":"api","message":"process started version=3.1.0"}
+{"ts":"2026-11-25T02:11:02Z","level":"error","service":"health","message":"healthcheck timeout path=/healthz latency_seconds=0.4 timeout_seconds=0.2"}
+{"ts":"2026-11-25T02:12:02Z","level":"error","service":"health","message":"healthcheck timeout path=/healthz latency_seconds=0.5 timeout_seconds=0.2"}
+{"ts":"2026-11-25T02:13:02Z","level":"error","service":"health","message":"healthcheck timeout path=/healthz latency_seconds=0.6 timeout_seconds=0.2"}
+{"ts":"2026-11-25T02:14:02Z","level":"error","service":"health","message":"healthcheck failures in the last 10 minutes count=240 path=/healthz"}
+{"ts":"2026-11-25T02:20:18Z","level":"error","service":"charges","message":"bank status captured stored as failed charge_id=ch_9001 amount=2200"}
+{"ts":"2026-11-25T02:21:40Z","level":"warning","service":"support","message":"merchant asked why a captured payment shows as failed charge_id=ch_9001"}
+{"ts":"2026-11-25T02:30:00Z","level":"error","service":"health","message":"healthcheck timeout path=/healthz latency_seconds=0.7 timeout_seconds=0.2"}

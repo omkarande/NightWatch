@@ -1,0 +1,8 @@
+{"ts":"2026-11-22T02:40:05Z","level":"info","service":"api","message":"process started version=2.3.0"}
+{"ts":"2026-11-22T02:48:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-22T02:58:11Z","level":"warning","service":"webhooks","message":"merchant endpoint returned 503 delivery_id=wh_100 attempt=1"}
+{"ts":"2026-11-22T02:58:11Z","level":"warning","service":"webhooks","message":"retry scheduled delivery_id=wh_100 attempt=2 delay_seconds=0"}
+{"ts":"2026-11-22T02:58:12Z","level":"error","service":"webhooks","message":"worker pool full pool_size=4 rejected=28 in_flight=4 delay_seconds=0"}
+{"ts":"2026-11-22T02:59:01Z","level":"error","service":"webhooks","message":"retry scheduled delivery_id=wh_188 attempt=6 delay_seconds=0"}
+{"ts":"2026-11-22T03:00:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-22T03:02:44Z","level":"error","service":"webhooks","message":"worker pool full pool_size=4 rejected=140 in_flight=4"}

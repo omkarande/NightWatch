@@ -1,0 +1,20 @@
+{
+  "deploys": [
+    {
+      "version": "4.0.2",
+      "at": "2026-11-16T10:24:00Z",
+      "summary": "Wait up to 3 seconds for the bank",
+      "files": [
+        "mintlane/bank.py"
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "at": "2026-11-24T02:55:00Z",
+      "summary": "Lower the bank client timeout to 200ms",
+      "files": [
+        "mintlane/bank.py"
+      ]
+    }
+  ]
+}

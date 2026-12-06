@@ -1,0 +1,7 @@
+{
+  "incident_id": "webhook-storm",
+  "cause_id": "webhook_retry_delay_zero",
+  "file": "mintlane/webhooks.py",
+  "evidence": "delay_seconds=0",
+  "summary": "Deploy 2.3.0 made retry_delay return 0, so every retry is due at once and the worker pool rejects the overflow."
+}

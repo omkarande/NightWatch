@@ -1,0 +1,2 @@
+{"ts":"2026-11-26T04:00:00Z","level":"info","service":"api","message":"process started version=5.0.0"}
+{"ts":"2026-11-26T04:00:01Z","level":"error","service":"api","message":"log stream truncated after 2 lines"}

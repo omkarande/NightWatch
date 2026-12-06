@@ -1,0 +1,7 @@
+{
+  "incident_id": "wrong-total",
+  "cause_id": "tax_rate_missing",
+  "file": "mintlane/config.py",
+  "evidence": "TAX_RATE_BPS missing",
+  "summary": "Deploy 3.0.1 removed TAX_RATE_BPS, so tax_on returns 0 and the charge total equals the amount."
+}

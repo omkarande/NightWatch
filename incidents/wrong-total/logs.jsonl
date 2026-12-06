@@ -1,0 +1,8 @@
+{"ts":"2026-11-23T03:05:01Z","level":"info","service":"api","message":"process started version=3.0.1"}
+{"ts":"2026-11-23T03:05:02Z","level":"warning","service":"billing","message":"TAX_RATE_BPS missing from config; tax defaulted to 0"}
+{"ts":"2026-11-23T03:10:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-23T03:22:18Z","level":"info","service":"charges","message":"charge created key=pay_771 amount=10000 tax=0 total=10000"}
+{"ts":"2026-11-23T03:28:41Z","level":"info","service":"charges","message":"charge created key=pay_772 amount=25000 tax=0 total=25000"}
+{"ts":"2026-11-23T03:36:02Z","level":"warning","service":"billing","message":"invoice total equals amount tax=0 count=64"}
+{"ts":"2026-11-23T03:40:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-23T03:44:19Z","level":"warning","service":"support","message":"merchant asked why tax was not collected on the last 64 charges"}

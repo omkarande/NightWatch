@@ -1,0 +1,16 @@
+{
+  "deploys": [
+    {
+      "version": "3.0.9",
+      "at": "2026-11-25T01:40:00Z",
+      "summary": "Tighten the healthcheck timeout to 0.2 seconds",
+      "files": ["mintlane/health.py"]
+    },
+    {
+      "version": "3.1.0",
+      "at": "2026-11-25T02:05:00Z",
+      "summary": "Map bank capture status onto the charge record",
+      "files": ["mintlane/status.py"]
+    }
+  ]
+}

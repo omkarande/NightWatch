@@ -1,0 +1,20 @@
+{
+  "deploys": [
+    {
+      "version": "3.0.0",
+      "at": "2026-11-20T08:00:00Z",
+      "summary": "Read the tax rate from service config",
+      "files": [
+        "mintlane/config.py"
+      ]
+    },
+    {
+      "version": "3.0.1",
+      "at": "2026-11-23T03:02:00Z",
+      "summary": "Remove billing overrides from the service config",
+      "files": [
+        "mintlane/config.py"
+      ]
+    }
+  ]
+}

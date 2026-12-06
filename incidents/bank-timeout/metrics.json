@@ -1,0 +1,39 @@
+{
+  "incident_id": "bank-timeout",
+  "series": [
+    {
+      "name": "bank_latency_p50_seconds",
+      "points": [
+        {
+          "ts": "2026-11-24T02:40:00Z",
+          "value": 0.96
+        },
+        {
+          "ts": "2026-11-24T03:05:00Z",
+          "value": 1.01
+        },
+        {
+          "ts": "2026-11-24T03:15:00Z",
+          "value": 0.99
+        }
+      ]
+    },
+    {
+      "name": "bank_timeouts",
+      "points": [
+        {
+          "ts": "2026-11-24T02:40:00Z",
+          "value": 0
+        },
+        {
+          "ts": "2026-11-24T03:05:00Z",
+          "value": 40
+        },
+        {
+          "ts": "2026-11-24T03:15:00Z",
+          "value": 190
+        }
+      ]
+    }
+  ]
+}

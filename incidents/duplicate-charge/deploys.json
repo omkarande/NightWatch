@@ -1,0 +1,20 @@
+{
+  "deploys": [
+    {
+      "version": "1.4.1",
+      "at": "2026-11-18T09:00:00Z",
+      "summary": "Keep idempotency replay for 24 hours",
+      "files": [
+        "mintlane/idempotency.py"
+      ]
+    },
+    {
+      "version": "1.4.2",
+      "at": "2026-11-21T02:51:00Z",
+      "summary": "Expire idempotency keys after 24 seconds",
+      "files": [
+        "mintlane/idempotency.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+:root {
+  color: #1c1915;
+  background: #f3efe6;
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #ddd4c6;
+  background: #fffdf8;
+}
+
+.brand {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.brand-sub,
+.muted {
+  margin: 0;
+  color: #6b645b;
+}
+
+nav {
+  display: flex;
+  gap: 0.75rem;
+}
+
+nav a {
+  color: #1c1915;
+  text-decoration: none;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid transparent;
+}
+
+nav a.active {
+  border-color: #1c1915;
+  background: #1c1915;
+  color: #fffdf8;
+}
+
+.page,
+.incident {
+  padding: 1.25rem 1.5rem 2.5rem;
+}
+
+.incident {
+  display: grid;
+  grid-template-columns: 16rem 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.6rem;
+}
+
+.lede {
+  max-width: 40rem;
+}
+
+.incident-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.incident-list button,
+.actions button,
+.primary {
+  width: 100%;
+  text-align: left;
+  background: #fffdf8;
+  border: 1px solid #ddd4c6;
+  padding: 0.65rem 0.75rem;
+  cursor: pointer;
+}
+
+.incident-list button.selected {
+  border-color: #9a3412;
+  box-shadow: inset 3px 0 0 #9a3412;
+}
+
+.title-row,
+.actions,
+.audit li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.actions button,
+.primary {
+  width: auto;
+}
+
+.primary {
+  background: #9a3412;
+  color: #fffdf8;
+  border-color: #9a3412;
+  margin: 0.8rem 0 1rem;
+}
+
+.danger {
+  background: #fffdf8;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+section {
+  margin-top: 1.25rem;
+}
+
+.status {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: #efe8dc;
+}
+
+.status-approved,
+.status-proposed {
+  background: #d9efe4;
+}
+
+.status-rejected,
+.status-insufficient_evidence {
+  background: #f8d7df;
+}
+
+.status-open {
+  background: #efe8dc;
+}
+
+pre {
+  margin: 0;
+  padding: 0.75rem;
+  overflow: auto;
+  max-height: 16rem;
+  background: #1c1915;
+  color: #f3efe6;
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: 0.84rem;
+  white-space: pre-wrap;
+}
+
+.trace {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.trace-kind {
+  margin: 0 0 0.3rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+textarea {
+  width: min(40rem, 100%);
+  padding: 0.6rem;
+  border: 1px solid #ddd4c6;
+  background: #fffdf8;
+}
+
+.audit {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.audit p {
+  margin: 0;
+  flex-basis: 100%;
+}
+
+.error {
+  color: #9f1239;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fffdf8;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid #ddd4c6;
+}
+
+@media (max-width: 800px) {
+  .incident {
+    grid-template-columns: 1fr;
+  }
+
+  .top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

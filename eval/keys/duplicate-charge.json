@@ -1,0 +1,7 @@
+{
+  "incident_id": "duplicate-charge",
+  "cause_id": "idempotency_window_seconds_24",
+  "file": "mintlane/idempotency.py",
+  "evidence": "window_seconds=24",
+  "summary": "Deploy 1.4.2 set WINDOW_SECONDS to 24, so a retry one minute later creates a second charge."
+}

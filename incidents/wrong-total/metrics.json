@@ -1,0 +1,39 @@
+{
+  "incident_id": "wrong-total",
+  "series": [
+    {
+      "name": "charge_requests",
+      "points": [
+        {
+          "ts": "2026-11-23T02:50:00Z",
+          "value": 70
+        },
+        {
+          "ts": "2026-11-23T03:20:00Z",
+          "value": 68
+        },
+        {
+          "ts": "2026-11-23T03:45:00Z",
+          "value": 72
+        }
+      ]
+    },
+    {
+      "name": "zero_tax_charges",
+      "points": [
+        {
+          "ts": "2026-11-23T02:50:00Z",
+          "value": 0
+        },
+        {
+          "ts": "2026-11-23T03:20:00Z",
+          "value": 22
+        },
+        {
+          "ts": "2026-11-23T03:45:00Z",
+          "value": 64
+        }
+      ]
+    }
+  ]
+}

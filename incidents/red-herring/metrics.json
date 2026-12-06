@@ -1,0 +1,21 @@
+{
+  "incident_id": "red-herring",
+  "series": [
+    {
+      "name": "healthcheck_failures",
+      "points": [
+        {"ts": "2026-11-25T01:30:00Z", "value": 0},
+        {"ts": "2026-11-25T02:10:00Z", "value": 40},
+        {"ts": "2026-11-25T02:30:00Z", "value": 240}
+      ]
+    },
+    {
+      "name": "succeeded_charges",
+      "points": [
+        {"ts": "2026-11-25T01:30:00Z", "value": 80},
+        {"ts": "2026-11-25T02:10:00Z", "value": 12},
+        {"ts": "2026-11-25T02:30:00Z", "value": 3}
+      ]
+    }
+  ]
+}

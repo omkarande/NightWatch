@@ -1,0 +1,7 @@
+{
+  "incident_id": "thin-evidence",
+  "cause_id": "insufficient_evidence",
+  "file": "",
+  "expected_status": "insufficient_evidence",
+  "summary": "The log stream stops after two lines, so a cause cannot be cited."
+}

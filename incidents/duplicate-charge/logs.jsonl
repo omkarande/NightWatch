@@ -1,0 +1,8 @@
+{"ts":"2026-11-21T02:52:10Z","level":"info","service":"api","message":"process started version=1.4.2"}
+{"ts":"2026-11-21T02:53:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-21T03:11:02Z","level":"info","service":"charges","message":"charge created key=pay_8f2 charge_id=ch_4401 amount=1500"}
+{"ts":"2026-11-21T03:12:03Z","level":"error","service":"charges","message":"idempotency miss key=pay_8f2 age_seconds=61 window_seconds=24 action=create_new_charge charge_id=ch_4402"}
+{"ts":"2026-11-21T03:12:40Z","level":"error","service":"charges","message":"idempotency miss key=pay_19c age_seconds=90 window_seconds=24 action=create_new_charge charge_id=ch_4408"}
+{"ts":"2026-11-21T03:13:05Z","level":"warning","service":"charges","message":"customer reported two debits key=pay_8f2 charge_ids=ch_4401,ch_4402"}
+{"ts":"2026-11-21T03:14:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-21T03:16:12Z","level":"error","service":"charges","message":"duplicate charges in the last 15 minutes count=86 window_seconds=24"}

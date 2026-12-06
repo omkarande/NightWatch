@@ -1,0 +1,20 @@
+{
+  "deploys": [
+    {
+      "version": "2.2.4",
+      "at": "2026-11-19T11:12:00Z",
+      "summary": "Back off webhook retries by doubling the wait",
+      "files": [
+        "mintlane/webhooks.py"
+      ]
+    },
+    {
+      "version": "2.3.0",
+      "at": "2026-11-22T02:36:00Z",
+      "summary": "Send webhook retries immediately",
+      "files": [
+        "mintlane/webhooks.py"
+      ]
+    }
+  ]
+}

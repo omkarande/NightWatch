@@ -1,0 +1,8 @@
+{"ts":"2026-11-24T02:58:04Z","level":"info","service":"api","message":"process started version=4.1.0"}
+{"ts":"2026-11-24T03:00:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-24T03:06:12Z","level":"error","service":"bank","message":"bank client timeout after 0.2s latency_seconds=1.02 route=capture"}
+{"ts":"2026-11-24T03:06:40Z","level":"error","service":"bank","message":"bank client timeout after 0.2s latency_seconds=0.98 route=capture"}
+{"ts":"2026-11-24T03:08:15Z","level":"info","service":"bank","message":"bank latency p50_seconds=1.01 p99_seconds=1.4"}
+{"ts":"2026-11-24T03:09:02Z","level":"error","service":"charges","message":"capture failed amount=5000 reason=bank client timeout after 0.2s"}
+{"ts":"2026-11-24T03:11:00Z","level":"info","service":"api","message":"healthcheck ok"}
+{"ts":"2026-11-24T03:12:33Z","level":"error","service":"bank","message":"timeouts in the last 10 minutes count=190 timeout_seconds=0.2"}

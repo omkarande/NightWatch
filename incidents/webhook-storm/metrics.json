@@ -1,0 +1,39 @@
+{
+  "incident_id": "webhook-storm",
+  "series": [
+    {
+      "name": "webhook_deliveries",
+      "points": [
+        {
+          "ts": "2026-11-22T02:30:00Z",
+          "value": 40
+        },
+        {
+          "ts": "2026-11-22T02:50:00Z",
+          "value": 44
+        },
+        {
+          "ts": "2026-11-22T03:05:00Z",
+          "value": 210
+        }
+      ]
+    },
+    {
+      "name": "webhook_pool_rejected",
+      "points": [
+        {
+          "ts": "2026-11-22T02:30:00Z",
+          "value": 0
+        },
+        {
+          "ts": "2026-11-22T02:50:00Z",
+          "value": 0
+        },
+        {
+          "ts": "2026-11-22T03:05:00Z",
+          "value": 140
+        }
+      ]
+    }
+  ]
+}

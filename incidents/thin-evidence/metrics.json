@@ -1,0 +1,11 @@
+{
+  "incident_id": "thin-evidence",
+  "series": [
+    {
+      "name": "charge_requests",
+      "points": [
+        {"ts": "2026-11-26T03:40:00Z", "value": 10}
+      ]
+    }
+  ]
+}

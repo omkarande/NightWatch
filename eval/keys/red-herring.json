@@ -1,0 +1,7 @@
+{
+  "incident_id": "red-herring",
+  "cause_id": "bank_status_mapped_to_failed",
+  "file": "mintlane/status.py",
+  "evidence": "stored as failed",
+  "summary": "Deploy 3.1.0 maps a captured bank payment to failed. The healthcheck timeouts are noise."
+}

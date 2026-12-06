@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/
+web/node_modules/
+web/dist/
+.cursor/
+
+# Local notes. The public repo is the app and README.md.
+PLAN.md
+PROGRESS.md
+explanation.md
+FIELD_NOTES.md
+DEMO.md

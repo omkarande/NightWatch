@@ -1,0 +1,7 @@
+{
+  "incident_id": "bank-timeout",
+  "cause_id": "bank_timeout_below_latency",
+  "file": "mintlane/bank.py",
+  "evidence": "timeout_seconds=0.2",
+  "summary": "Deploy 4.1.0 set TIMEOUT_SECONDS to 0.2 while bank latency stays near 1 second, so capture times out."
+}
